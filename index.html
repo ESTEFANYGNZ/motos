@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Motores y Motos MX</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Roboto', sans-serif; }
+    body { line-height: 1.6; color: #000; background: #f4f4f4; }
+    a { text-decoration: none; color: inherit; }
+
+    /* HEADER */
+    header {
+      background: linear-gradient(135deg, #ff6600, #ff0000);
+      color: #fff; /* Letras blancas */
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 { font-size: 3rem; margin-bottom: 10px; text-shadow: 2px 2px 8px rgba(0,0,0,0.5);}
+    header p { font-size: 1.3rem; text-shadow: 1px 1px 5px rgba(0,0,0,0.4); }
+
+    /* NAV */
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #111;
+      padding: 12px 0;
+    }
+    nav a { color: #fff; margin: 0 20px; font-weight: bold; transition: 0.3s; text-transform: uppercase; }
+    nav a:hover { color: #ff6600; }
+
+    /* HERO */
+    .hero {
+      background: url('https://images.unsplash.com/photo-1558981403-c5f9899a28bc?fm=jpg') no-repeat center center/cover;
+      height: 450px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: #fff; /* Letras blancas */
+      text-shadow: 2px 2px 12px rgba(0,0,0,0.7);
+    }
+    .hero h2 { font-size: 2.5rem; max-width: 700px; }
+
+    /* CONTENEDOR */
+    .container { max-width: 1200px; margin: 40px auto; padding: 0 20px; }
+
+    /* SECCIONES */
+    section { margin-bottom: 60px; }
+    section h2 { text-align: center; margin-bottom: 30px; font-size: 2.2rem; color: #fff; background: #ff6600; display: inline-block; padding: 10px 20px; border-radius: 8px; }
+    section p { text-align: center; font-size: 1.1rem; max-width: 800px; margin: 20px auto; color: #000; }
+
+    /* GALERÍA DE MOTOS */
+    .motos-container { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+    .moto-card {
+      flex: 1 1 300px;
+      background: #fff;
+      border-radius: 15px;
+      padding: 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+      transition: transform 0.3s, box-shadow 0.3s;
+      color: #000; /* Texto negro */
+    }
+    .moto-card:hover { transform: translateY(-10px); box-shadow: 0 15px 30px rgba(0,0,0,0.4);}
+    .moto-card img { width: 100%; border-radius: 12px; }
+    .moto-card h3 { margin: 10px 0; color: #ff6600; }
+    .moto-card p { margin-bottom: 5px; }
+
+    /* MAPA */
+    .map-container { text-align:center; margin-top:20px; }
+    iframe { width: 100%; height: 400px; border:0; border-radius:10px; }
+
+    /* FORMULARIO CONTACTO */
+    form { max-width:600px; margin: 0 auto; display:flex; flex-direction:column; gap:15px; }
+    input, textarea { padding:12px; border-radius:5px; border:1px solid #ccc; width:100%; font-size:1rem; color: #000; }
+    button { padding:14px; border:none; background: linear-gradient(135deg, #ff6600, #ff0000); color:#fff; border-radius:5px; font-weight:bold; cursor:pointer; transition:0.3s; font-size:1.1rem;}
+    button:hover { background: linear-gradient(135deg, #ff8533, #ff3333); }
+
+    /* FOOTER */
+    footer { background:#111; color:#fff; text-align:center; padding:35px 20px; font-size:0.9rem; }
+
+    /* RESPONSIVE */
+    @media(max-width:768px){ 
+      nav { flex-direction: column; } 
+      nav a { margin:10px 0; } 
+      .motos-container { flex-direction: column; } 
+      .hero h2 { font-size: 2rem; padding: 0 10px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Motores y Motos MX</h1>
+  <p>La mejor selección de motos con garantía y estilo</p>
+</header>
+
+<nav>
+  <a href="#inicio">Inicio</a>
+  <a href="#motos">Motos</a>
+  <a href="#quienes-somos">Quiénes Somos</a>
+  <a href="#ubicacion">Ubicación</a>
+  <a href="#contacto">Contáctanos</a>
+</nav>
+
+<section class="hero" id="inicio">
+  <h2>Encuentra tu moto ideal con nuestras especificaciones y precios accesibles</h2>
+</section>
+
+<!-- SECCIÓN MOTOS -->
+<section id="motos">
+  <div class="container">
+    <h2>Nuestras Motos</h2>
+    <div class="motos-container">
+      <div class="moto-card">
+        <img src="https://images.unsplash.com/photo-1558981403-c5f9899a28bc?fm=jpg" alt="Moto 1">
+        <h3>Moto Sport X100</h3>
+        <p>Motor: 250cc | Velocidad Máx: 180 km/h</p>
+        <p>Precio: $65,000 MXN</p>
+      </div>
+      <div class="moto-card">
+        <img src="https://st.depositphotos.com/1154952/4695/i/450/depositphotos_46956201-stock-photo-young-man-riding-big-bike.jpg" alt="Moto 2">
+        <h3>Moto Cruiser Z200</h3>
+        <p>Motor: 300cc | Velocidad Máx: 160 km/h</p>
+        <p>Precio: $72,000 MXN</p>
+      </div>
+      <div class="moto-card">
+        <img src="https://previews.123rf.com/images/miloslav/miloslav1101/miloslav110100057/8621209-black-sport-bike-on-a-white-background-in-different-perspectives.jpg" alt="Moto 3">
+        <h3>Moto Adventure A150</h3>
+        <p>Motor: 150cc | Velocidad Máx: 140 km/h</p>
+        <p>Precio: $48,000 MXN</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUIÉNES SOMOS -->
+<section id="quienes-somos">
+  <div class="container">
+    <h2>Quiénes Somos</h2>
+    <p>Somos una empresa dedicada a la venta y distribución de motos y motores de alta calidad. Contamos con años de experiencia y un equipo especializado para ofrecer la mejor atención a nuestros clientes.</p>
+  </div>
+</section>
+
+<!-- UBICACIÓN -->
+<section id="ubicacion">
+  <div class="container">
+    <h2>Ubicación</h2>
+    <div class="map-container">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3763.1352348971796!2d-99.153326!3d19.499167!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d1ff3fcb472789%3A0x5e0f9fefcd5c6e7!2sPoniente%20146%20547C%2C%20Lindavista%2C%20CDMX!5e0!3m2!1ses!2smx!4v1600000000000!5m2!1ses!2smx" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- CONTÁCTANOS -->
+<section id="contacto">
+  <div class="container">
+    <h2>Contáctanos</h2>
+    <form>
+      <input type="text" placeholder="Nombre" required>
+      <input type="email" placeholder="Correo electrónico" required>
+      <input type="text" placeholder="Asunto" required>
+      <textarea rows="5" placeholder="Mensaje" required></textarea>
+      <button type="submit">Enviar Mensaje</button>
+    </form>
+    <p style="text-align:center; margin-top:15px;">O contáctanos por WhatsApp: +52 556 139 1417</p>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2025 Motores y Motos MX. Todos los derechos reservados.</p>
+  <p>Correo: motoresyrefaccionesmx@gmail.com</p>
+</footer>
+
+</body>
+</html>
+ i
